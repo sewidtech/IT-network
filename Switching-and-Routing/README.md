@@ -24,7 +24,7 @@ Linux1 --- SW1 --- R1 --- SW2 --- Linux2
 | R1 Gi0/0 | 192.168.13.254 | 255.255.255.0 |
 | R1 Gi0/1 | 192.168.14.254 | 255.255.255.0 |
 | Linux2 | 192.168.14.2 | 255.255.255.0 |
-
+![Network Topology](screenshots/network-topology.png)
 ## Lab Objectives
 
 - Configure two separate IPv4 networks.
